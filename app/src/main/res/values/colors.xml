@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Navy POS Theme Colors -->
+    <color name="bg_dark">#0F172A</color>
+    <color name="bg_card">#1E293B</color>
+    <color name="bg_card_hover">#334155</color>
+    
+    <!-- Accent Colors -->
+    <color name="accent_green">#82C9A1</color>
+    <color name="accent_green_bright">#6EE7B7</color>
+    <color name="accent_amber">#F59E0B</color>
+    <color name="status_green">#22C55E</color>
+    <color name="status_red">#EF4444</color>
+    <color name="status_yellow">#F59E0B</color>
+    <color name="status_blue">#3B82F6</color>
+    
+    <!-- Text Colors -->
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_dark">#0F172A</color>
+    
+    <!-- Legacy Colors (keep for compatibility) -->
+    <color name="primary">#82C9A1</color>
+    <color name="primary_dark">#0F172A</color>
+    <color name="secondary">#1E293B</color>
+    <color name="accent">#F59E0B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_100">#F3F4F6</color>
+    <color name="gray_600">#94A3B8</color>
+    <color name="gray_900">#0F172A</color>
+</resources>

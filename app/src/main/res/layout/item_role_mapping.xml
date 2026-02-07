@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="8dp">
+
+    <TextView
+        android:id="@+id/txtRole"
+        android:layout_width="80dp"
+        android:layout_height="wrap_content"
+        android:text="Kitchen"
+        android:textColor="@color/text_white"
+        android:textSize="14sp" />
+
+    <TextView
+        android:id="@+id/txtPrinter"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="(Not assigned)"
+        android:textColor="@color/text_muted"
+        android:textSize="13sp"
+        android:layout_marginHorizontal="8dp" />
+
+    <Button
+        android:id="@+id/btnChange"
+        android:layout_width="wrap_content"
+        android:layout_height="32dp"
+        android:text="Change"
+        android:textSize="11sp"
+        android:minWidth="0dp"
+        android:paddingHorizontal="12dp"
+        android:background="@drawable/button_secondary" />
+</LinearLayout>

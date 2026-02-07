@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Printer Roles"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:textColor="@color/gray_900" />
+
+    <CheckBox
+        android:id="@+id/cbRoleKot"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Kitchen Orders (KOT)"
+        android:checked="true" />
+
+    <CheckBox
+        android:id="@+id/cbRoleBill"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bills / Receipts"
+        android:checked="true" />
+
+    <CheckBox
+        android:id="@+id/cbRoleDrawer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Cash Drawer Attached"
+        android:checked="false" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="16dp"
+        android:background="#E0E0E0" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Paper Width"
+        android:textStyle="bold"
+        android:textSize="14sp"
+        android:textColor="@color/gray_900" />
+
+    <Spinner
+        android:id="@+id/spinnerPaperWidth"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/spinner_background" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Most thermal printers use 80mm. Small portable printers often use 58mm."
+        android:textColor="@color/gray_600"
+        android:textSize="12sp" />
+
+</LinearLayout>
